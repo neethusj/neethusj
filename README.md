@@ -19,17 +19,20 @@ I'm transitioning from Computer Science education into AI/ML development, with h
 - Pandas & NumPy
 - Git & GitHub
 
-### 🚀 Projects
+## 🚀 Projects
 
 - **Credit Card Fraud Detection** — XGBoost + Streamlit
 - **Facial Expression Recognition** — CNN / Transfer Learning
 - **Insurance RAG Chatbot** — LangChain + FAISS + LLM
+- **Multi-Agent Recruitment Framework** — Agentic AI + Multi-Agent RAG
 
-### 📚 Currently Learning
+## 📚 Technical Focus
 
-- Agentic AI
-- AI Agent Development
-- Generative AI
+- Agentic AI and Multi-Agent Systems
+- Generative AI and Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- AI Application Development and Deployment
+
 
 ### 🎯 Career Goal
 
